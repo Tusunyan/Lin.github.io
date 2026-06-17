@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lin</title>
+    <style>
+        body {
+            background: #111;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+        }
+
+        .card {
+            max-width: 500px;
+            margin: auto;
+            background: #1e1e1e;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 0 15px rgba(255,255,255,0.1);
+        }
+
+        h1 {
+            color: #ff66cc;
+        }
+
+        .info {
+            margin: 15px 0;
+            font-size: 18px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #333;
+            padding: 8px 12px;
+            margin: 5px;
+            border-radius: 10px;
+        }
+
+        .status {
+            color: #ff5555;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>ᛝ Lin /ᐠ ¬`‸´¬ マ</h1>
+
+        <p class="status">ᛝ MP : Fermés</p>
+
+        <div class="info">
+            <span class="badge">🎵 Music</span>
+            <span class="badge">🎮 Gaming</span>
+            <span class="badge">🎸 Guitare électrique</span>
+            <span class="badge">🐻 FNaF</span>
+        </div>
+
+        <div class="info">
+            <strong>Identité :</strong><br>
+            Bigenre 🏳️‍⚧️<br>
+            Bisexuelle 🩷💜💙
+        </div>
+    </div>
+
+</body>
+</html>
